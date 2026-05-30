@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Photography & Postcards</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root { --dark: #1a1a1a; --light: #ffffff; --gray: #f4f4f4; --accent: #333; }
+        body { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; margin: 0; color: var(--dark); line-height: 1.6; }
+        header { padding: 40px 20px; text-align: center; background: var(--light); border-bottom: 1px solid #eee; }
+        nav { position: sticky; top: 0; background: rgba(255,255,255,0.95); padding: 15px; text-align: center; z-index: 1000; border-bottom: 1px solid #eee; }
+        nav a { margin: 0 15px; text-decoration: none; color: var(--dark); font-weight: bold; text-transform: uppercase; font-size: 0.8rem; letter-spacing: 1px; }
+        
+        section { padding: 60px 20px; max-width: 1000px; margin: auto; }
+        h2 { text-align: center; text-transform: uppercase; letter-spacing: 3px; margin-bottom: 40px; }
+
+        /* Portfolio Grid */
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 15px; }
+        .grid img { width: 100%; height: 300px; object-fit: cover; transition: 0.3s; cursor: pointer; border-radius: 4px; }
+        .grid img:hover { opacity: 0.8; }
+
+        /* Shop Section */
+        .shop-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; }
+        .product-card { border: 1px solid #eee; padding: 15px; text-align: center; border-radius: 8px; }
+        .product-card img { width: 100%; height: auto; margin-bottom: 15px; }
+        .buy-btn { background: var(--dark); color: white; padding: 10px 20px; text-decoration: none; display: inline-block; border-radius: 5px; margin-top: 10px; transition: 0.3s; }
+        .buy-btn:hover { background: #555; }
+
+        /* About & Contact */
+        .about-content { display: flex; align-items: center; gap: 40px; flex-wrap: wrap; }
+        .about-text { flex: 1; min-width: 300px; }
+        .contact-form input, .contact-form textarea { width: 100%; padding: 12px; margin-bottom: 10px; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box;}
+        .submit-btn { background: var(--dark); color: white; border: none; padding: 12px 25px; cursor: pointer; width: 100%; font-size: 1rem; }
+
+        footer { text-align: center; padding: 40px; font-size: 0.8rem; color: #888; border-top: 1px solid #eee; }
+        @media (max-width: 600px) { .about-content { text-align: center; } }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>YOUR NAME PHOTOGRAPHY</h1>
+    <p>Capturing moments, one frame at a time.</p>
+</header>
+
+<nav>
+    <a href="#portfolio">Portfolio</a>
+    <a href="#shop">Shop Postcards</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<!-- Portfolio -->
+<section id="portfolio">
+    <h2>Portfolio</h2>
+    <div class="grid">
+        <img src="https://via.placeholder.com/600x400" alt="Work 1">
+        <img src="https://via.placeholder.com/600x400" alt="Work 2">
+        <img src="https://via.placeholder.com/600x400" alt="Work 3">
+        <img src="https://via.placeholder.com/600x400" alt="Work 4">
+    </div>
+</section>
+
+<!-- Shop -->
+<section id="shop" style="background: var(--gray);">
+    <h2>Postcard Shop</h2>
+    <p style="text-align: center; margin-bottom: 40px;">Physical postcards delivered to your door.</p>
+    <div class="shop-grid">
+        <div class="product-card">
+            <img src="https://via.placeholder.com/400x250" alt="Postcard 1">
+            <h3>Sunset Series #1</h3>
+            <p>$4.99</p>
+            <a href="YOUR_PAYHIP_LINK_HERE" class="buy-btn">Buy Now</a>
+        </div>
+        <div class="product-card">
+            <img src="https://via.placeholder.com/400x250" alt="Postcard 2">
+            <h3>City Lights Postcard</h3>
+            <p>$4.99</p>
+            <a href="YOUR_PAYHIP_LINK_HERE" class="buy-btn">Buy Now</a>
+        </div>
+    </div>
+</section>
+
+<!-- About -->
+<section id="about">
+    <div class="about-content">
+        <img src="https://via.placeholder.com/300" alt="Me" style="border-radius: 50%; width: 250px;">
+        <div class="about-text">
+            <h2>About Me</h2>
+            <p>Hi, I'm [Your Name]. I am a photographer based in [Your City]. I specialize in [Your Niche, e.g., landscapes/street photography].</p>
+            <p>I started this postcard shop to turn my digital art into something physical you can touch and share with others.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Contact -->
+<section id="contact" style="background: var(--gray);">
+    <h2>Contact Me</h2>
+    <div class="contact-form" style="max-width: 500px; margin: auto;">
+        <form action="https://formspree.io/f/YOUR_UNIQUE_ID" method="POST">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+            <button type="submit" class="submit-btn">Send Message</button>
+        </form>
+    </div>
+</section>
+
+<footer>
+    <p>&copy; 2024 Your Name Photography. Powered by creativity.</p>
+</footer>
+
+</body>
+</html>
